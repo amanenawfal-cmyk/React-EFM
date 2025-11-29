@@ -1,0 +1,64 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "titre": "Inspection et Diagnostic Initial",
+      "description": "Vérifier l'état du châssis, de la carrosserie et des points d'ancrage de la suspension.",
+      "statut": "Done"
+    },
+    {
+      "id": "2",
+      "titre": "Achat des Pièces Clés",
+      "description": "Commander les amortisseurs ajustables, les ressorts courts et les barres stabilisatrices renforcées.",
+      "statut": "Done"
+    },
+    {
+      "id": "3",
+      "titre": "Démontage de la Suspension Avant",
+      "description": "Retirer les jambes de force, les triangles de suspension et les tirants de l'essieu avant.",
+      "statut": "Doing"
+    },
+    {
+      "id": "4",
+      "titre": "Préparation et Traitement du Châssis",
+      "description": "Nettoyer et appliquer un traitement antirouille aux supports de suspension et aux passages de roue.",
+      "statut": "Doing"
+    },
+    {
+      "id": "5",
+      "titre": "Assemblage des Nouveaux Amortisseurs",
+      "description": "Installer les ressorts courts et les coupelles réglables sur les nouvelles jambes de force.",
+      "statut": "Doing"
+    },
+    {
+      "id": "6",
+      "titre": "Montage de la Nouvelle Suspension Avant",
+      "description": "Fixer l'ensemble des composants avant et régler les premiers angles de carrossage/chasse.",
+      "statut": "To do"
+    },
+    {
+      "id": "7",
+      "titre": "Installation de la Suspension Arrière",
+      "description": "Remplacer les amortisseurs et les ressorts arrière ; installer la barre stabilisatrice renforcée.",
+      "statut": "To do"
+    },
+    {
+      "id": "8",
+      "titre": "Remplacement des Silent-Blocs",
+      "description": "Changer tous les silent-blocs (bushings) par des versions en polyuréthane pour une meilleure rigidité.",
+      "statut": "To do"
+    },
+    {
+      "id": "9",
+      "titre": "Alignement Géométrique Complet",
+      "description": "Faire effectuer une géométrie 3D par un professionnel pour définir le parallélisme et le carrossage optimaux.",
+      "statut": "To do"
+    },
+    {
+      "id": "10",
+      "titre": "Test Routier et Ajustements Finaux",
+      "description": "Tester la voiture en conditions réelles (ville/route) et ajuster la hauteur de caisse et la dureté des amortisseurs.",
+      "statut": "To do"
+    }
+  ]
+}
